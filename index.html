@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Clone</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="./styles/style.css" />
+
+    <!-- boostrap icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <!-- layout -->
+    <div class="layout">
+      <!-- aside -->
+      <aside>
+        <!-- logo -->
+        <figure>
+          <img src="./images/logo.png" alt="" />
+          <span>Spotify</span>
+        </figure>
+
+        <!-- navigation -->
+
+        <nav>
+          <!-- nav item -->
+          <a href="#">
+            <i class="bi bi-house"></i>
+            <span>Ana Sayfa</span>
+          </a>
+
+          <!-- nav item -->
+          <a href="#">
+            <i class="bi bi-search"></i>
+            <span>Arama</span>
+          </a>
+          <!-- nav item -->
+          <a href="#">
+            <i class="bi bi-collection"></i>
+            <span>Kütüphaneler</span>
+          </a>
+          <!-- nav item -->
+          <a href="#">
+            <i class="bi bi-music-note-list"></i>
+            <span>Çalma Listesi</span>
+          </a>
+          <!-- nav item -->
+          <a href="#">
+            <i class="bi bi-heart"></i>
+            <span>Beğenilen Şarkılar</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- main -->
+
+      <main>
+        <!-- header -->
+        <header>
+          <!-- form -->
+          <form>
+            <input type="search" placeholder="müzik arayınız ..." />
+            <button type="submit"><i class="bi bi-search"></i></button>
+          </form>
+
+          <!-- navigation -->
+
+          <nav>
+            <a href="#">Premium</a>
+            <a href="#">Destek</a>
+            <a href="#">Oturum Aç</a>
+          </nav>
+        </header>
+
+        <!-- music wrapper -->
+
+        <section class="music-wrapper">
+          <!-- title -->
+
+          <h1 id="music-title">Popüler Müzikler</h1>
+          <!-- music list -->
+          <div class="music-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <!-- player -->
+    <section class="player">
+      <!-- info -->
+      <div class="info">
+        <img src="./images/plak.png" alt="" />
+        <div></div>
+      </div>
+
+      <!-- audio -->
+      <div class="audio-wrapper">
+        <audio src="controls"></audio>
+      </div>
+      <!-- icons -->
+
+      <div class="icons">
+        <i class="bi bi-apple-music"></i>
+        <i class="bi bi-music-note-list"></i>
+        <i class="bi bi-pc-display"></i>
+      </div>
+    </section>
+
+    <!-- js bağlantı -->
+
+    <script src="./js/main.js" type="module"></script>
+  </body>
+</html>
