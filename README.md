@@ -20,6 +20,6 @@ Spotify API / Mock API	Müzik verilerinin alınması için kullanıldı.
 
 
 🎥 Ekran Kaydı
-<img width="1366" height="768" alt="Ekran Görüntüsü (2)" src="https://github.com/user-attachments/assets/142a27c5-7524-443f-b420-9ed9db4da084" />
 
+<img width="1366" height="633" alt="Ekran Görüntüsü (2)" src="https://github.com/user-attachments/assets/46dc2ba5-323a-40b7-b8f6-6bcd6ff8ce55" />
 
